@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Logs e temporários
+*.log
+*.tmp
+*.swp
+
+# Docker
+*.pid
+
+# Terraform (se usar aqui)
+.terraform/
+.terraform.tfstate*
+*.tfstate*
+crash.log
+
+# Node (se existir)
+node_modules/
+
+# Sistema
+.DS_Store
+Thumbs.db
